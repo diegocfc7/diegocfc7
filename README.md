@@ -1,59 +1,48 @@
 # 👋 Olá! I'm Diego
 
-### Operations • Data • Technology • AI
+### Operations Director | Data • Technology • AI
 
-🇧🇷 **PT**
-Sou Diretor de Operações, apaixonado por transformar desafios operacionais em **processos mais inteligentes, dados acionáveis e soluções digitais**.
+🇧🇷 **Transformando desafios operacionais em processos mais inteligentes, dados acionáveis e soluções digitais.**
 
-Minha atuação está na interseção entre **Operações, Tecnologia e Dados**, utilizando análise, automação e inteligência artificial para melhorar eficiência, visibilidade, tomada de decisão e performance operacional.
+🇺🇸 **Turning operational challenges into smarter processes, actionable data, and digital solutions.**
 
-🇺🇸 **EN**
-I'm an Operations Director focused on turning real-world operational challenges into **smarter processes, actionable data, and digital solutions**.
+Atuo na interseção entre **Operações, Tecnologia e Dados**, explorando analytics, automação e inteligência artificial para melhorar decisões, eficiência e performance operacional.
 
-I work at the intersection of **Operations, Technology, and Data**, using analytics, automation, and artificial intelligence to improve efficiency, visibility, decision-making, and operational performance.
+I work at the intersection of **Operations, Technology, and Data**, exploring analytics, automation, and AI to improve decision-making, efficiency, and operational performance.
+
+> **Operations × Data × Technology × AI**
 
 ---
 
 ## 🚀 What I do
 
-```text
-Operational Challenge
-        ↓
-     Analysis
-        ↓
-      Data
-        ↓
- Technology & AI
-        ↓
- Better Decisions
-        ↓
- Better Operations
-```
+| 📊 Operational Analytics | ⚙️ Process Optimization |
+| --- | --- |
+| KPIs, dashboards, performance monitoring and decision support. | Workflow analysis, operational efficiency and continuous improvement. |
 
-My main areas of interest:
-
-📊 **Operational Analytics**
-Dashboards, KPIs, performance monitoring and decision support.
-
-⚙️ **Process Optimization**
-Workflow analysis, operational efficiency and continuous improvement.
-
-🤖 **Artificial Intelligence**
-AI applied to operations, analysis, productivity and decision-making.
-
-🔄 **Automation**
-Reducing manual work and transforming repetitive processes into scalable workflows.
-
-📍 **Logistics & Field Operations**
-Technology applied to logistics, geolocation, tracking and field-response operations.
+| 🤖 AI for Operations | 🔄 Automation |
+| --- | --- |
+| AI applied to analysis, productivity and decision-making. | Turning repetitive processes into smarter and scalable workflows. |
 
 ---
 
-## 🧠 Operations + Technology
+## 🧠 How I think about technology
 
-I believe the best technology starts with understanding the operation.
+I believe technology creates the most value when it starts with a **real operational problem**.
 
-My approach is simple:
+```text
+Operational Challenge
+        ↓
+Understand the Process
+        ↓
+Structure the Data
+        ↓
+Technology & Automation
+        ↓
+Measure the Results
+        ↓
+Continuous Improvement
+```
 
 > **Understand the problem → structure the data → simplify the process → build the solution → measure the result.**
 
@@ -63,87 +52,96 @@ Technology is not the destination.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tech & Tools
 
-### Data & Analytics
+### 📊 Data & Analytics
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-### Development
+### 💻 Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-### AI & Productivity
+### 🤖 AI & Productivity
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge\&logo=openai\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 📂 Projects / Projetos
 
+I'm building this space to share projects focused on **operations, analytics, automation and AI**.
+
+🇧🇷 Este espaço está sendo construído para compartilhar projetos relacionados a **operações, análise de dados, automação e inteligência artificial**.
+
 ### 📊 Operational Analytics
+Dashboards and analytical tools designed to transform operational data into actionable management information.
 
-Development of dashboards and analytical tools designed to transform operational data into management information.
-
-**Focus:** KPIs • Productivity • Performance • SLA • Conversion • Operational efficiency
-
----
+`KPIs` `Performance` `SLA` `Productivity` `Conversion` `Data Visualization`
 
 ### ⚙️ Operations Tools
+Digital tools created to solve real operational challenges and improve workflows.
 
-Digital solutions created from real operational needs.
-
-**Focus:** Workflow optimization • Process control • Automation • Decision support
-
----
+`Process Optimization` `Workflow` `Automation` `Decision Support`
 
 ### 🤖 AI for Operations
+Experiments exploring practical applications of artificial intelligence in operational management.
 
-Experiments and applications exploring how artificial intelligence can support operational management.
+`Artificial Intelligence` `AI Agents` `Analysis` `Automation` `Productivity`
 
-**Focus:** AI Agents • Analysis • Automation • Productivity • Decision-making
-
----
-
-## 🔬 Currently exploring
-
-```text
-AI + Operations
-AI Agents
-Operational Intelligence
-Data Visualization
-Workflow Automation
-Predictive Analytics
-Process Optimization
-```
+> 🚧 **Projects coming soon.**
 
 ---
 
-## 🎯 My philosophy
+## 🔬 Currently Exploring
 
-> **Technology should make operations simpler, faster and smarter.**
-
-I don't build technology just for the sake of technology.
-
-I build solutions to **solve problems, improve processes and create measurable results.**
-
----
-
-## 🌎 PT / EN
-
-🇧🇷 Curitiba, Paraná — Brasil
-💼 Operations & Technology
-📊 Data-driven management
-🤖 AI enthusiast
-🚀 Always building something
+- 🤖 AI applied to Operations
+- 🧠 AI Agents
+- 📊 Operational Intelligence
+- 📈 Data Visualization
+- 🔄 Workflow Automation
+- ⚙️ Process Optimization
+- 🔮 Predictive Analytics
 
 ---
 
-### Thanks for visiting! / Obrigado pela visita! 👋
+## 🎯 Principles
 
-**Operations × Data × Technology × AI**
+**Data should lead to action.**
+
+**Automation should remove friction.**
+
+**Technology should simplify operations.**
+
+**AI should augment decision-making.**
+
+**Results should be measurable.**
+
+---
+
+## 🌎 About Me
+
+🇧🇷 **Curitiba, Paraná — Brazil**
+
+💼 Operations Management  
+📊 Data-driven Decision Making  
+⚙️ Process Improvement  
+🤖 Artificial Intelligence  
+🚀 Technology applied to real-world operations
+
+---
+
+<div align="center">
+
+### Operations × Data × Technology × AI
+
+**Building smarter ways to operate.**
+
+Obrigado pela visita • Thanks for visiting 👋
+
+</div>
